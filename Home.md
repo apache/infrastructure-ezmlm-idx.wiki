@@ -10,8 +10,6 @@ This repository's 'main' branch holds the current version of the code. Changes s
 
 Ideally proposed changes should come with changes to the ezmlm test suite.
 
-Acceptance testing can be done by building the updated code on the mailserver, and pointing the qmail configurations of specific testing lists to this updated version of ezmlm.
+# Integration testing and deploying
 
-# Deploying
-
-After acceptance testing, the new version can be deployed by updating the version commit in the Puppet configuration of the mailserver.
+ASF-internal documentation on integration testing and deployment can be found at https://cwiki.apache.org/confluence/spaces/INFRA/pages/449285354/ezmlm-idx+patches+updates+testing+framework (private).
